@@ -10,14 +10,14 @@ The following values are supported:
 
 So, to disable it, run
 
-echo 0 | sudo tee /proc/sys/kernel/randomize_va_space
+    echo 0 | sudo tee /proc/sys/kernel/randomize_va_space
 
 and to enable it again, run
 
-echo 2 | sudo tee /proc/sys/kernel/randomize_va_space
+    echo 2 | sudo tee /proc/sys/kernel/randomize_va_space
 
 This won't survive a reboot, so you'll have to configure this in sysctl. Add a file /etc/sysctl.d/01-disable-aslr.conf containing:
 
-kernel.randomize_va_space = 0
+    kernel.randomize_va_space = 0
 
 should permanently disable this.
