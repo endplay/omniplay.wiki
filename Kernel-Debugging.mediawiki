@@ -1,0 +1,5 @@
+=== Tips and Tricks on kernel debugging ===
+
+[[Setting up netconsole]]
+
+[[Disable ASLR]]
