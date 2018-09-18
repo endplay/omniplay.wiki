@@ -1,5 +1,4 @@
-Omniplay is our implementation of Arnold, using version of the the linux kernel (3.5.0) with deterministic replay.  This page holds information on installing and using the omniplay system.  For information on omniplay development, please see [[Hacking Omniplay]].
-
+Omniplay is our version of the the linux kernel (3.5.0) with deterministic replay.  This page holds information on installing and using the omniplay system.  For information on omniplay development, please see [[Hacking Omniplay]].
 
 = Installing Omniplay =
 
@@ -221,6 +220,7 @@ If you would like a simpler way to replay all groups from id <m> to <n>, try:
 
     ./testall.py <m> <n>
 
+NOTE/FIXME: This only works if your username is jflinn... I'll work on fixing it later...
 
 (omitting the last <n> argument replays everything from m onward).   The replaying
 will stop if any replay was unsuccessful.
