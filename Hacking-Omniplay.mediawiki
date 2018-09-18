@@ -1,0 +1,19 @@
+Omniplay is our version of the 32bit linux 3.5.0 kernel modified to support deterministic replay.  This page contains information about development on omniplay.
+
+If you haven't installed omniplay yet please see [[Omniplay Repository]] for a guide on how to begin using omniplay.
+
+= Repository Layout =
+
+The omniplay repository contains several major components, our modified kernel, our modified glibc, replay supported pin-tools, and replay utilities.
+
+== The Omniplay Kernel ==
+
+The kernel may be found in $OMNIPLAY_DIR/linux-lts-quantal-3.5.0.  The kernel syscall table is modified so all syscalls point to shim_<syscallname> instead of sys_<syscallname>.
+
+All of the shim_<syscallname> functions are then defined in the kernel/replay.c file.
+
+A lxr view of our source may be found here (FIXME: lxr not setup):
+
+    https://endplay.eecs.umich.edu/lxr
+
+FIXME: Finish writing this...
