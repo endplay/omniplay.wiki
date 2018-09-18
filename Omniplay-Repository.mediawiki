@@ -9,7 +9,7 @@ This info is also available (hopefully up-to-date) in the README.
 === Setup your OMNIPLAY_ENVIRONMENT ===
 Run the following code one time to setup your $OMNIPLAY_DIR environment
 
-Assuming that <omniplay> is the root directory where you checked out the source:
+Assuming that \<omniplay\> is the root directory where you checked out the source:
 
     cd <omniplay>/scripts
     ./setup.sh
