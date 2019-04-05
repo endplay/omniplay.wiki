@@ -22,7 +22,7 @@ NOTE: You may also check out ./setup.sh -h and see if you want any of the additi
 Also, setup an inital .config image for your kernel.  If you don't want to muck around with building one yourself one is available here:
 
     cd $OMNIPLAY_DIR/linux-lts-quantal-3.5.0
-    wget http://web.eecs.umich.edu/~ddevec/omniplay.config
+    wget https://www.cc.gatech.edu/~ddevecsery6/omniplay.config
     mv omniplay.config .config
 
 
