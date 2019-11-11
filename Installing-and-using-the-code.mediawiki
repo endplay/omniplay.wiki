@@ -57,7 +57,7 @@ To attach a pin tool (the io.so tool):
     rec_dir = env.get_record_dir(group_id)
     env.run_tool(rec_dir, "io.so")
 
-More information about the omniplay module may be found with "pydoc (omniplay|omniplay.env|omniplay.logdb|omniplay.parseklog)".  The module code is found in $OMNIPLAY_DIR/python_environment/omniplay/.
+More information about the omniplay module may be found with "pydoc (omniplay|omniplay.env|omniplay.logdb|omniplay.parseklog)".  The module code is found in $OMNIPLAY_DIR/python_environ/omniplay/.
 
 == Bash prompt ==
 If you want your bash prompt to show that you're currently recording, add this to your .bashrc
