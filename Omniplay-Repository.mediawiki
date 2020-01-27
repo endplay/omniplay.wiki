@@ -6,6 +6,8 @@ This info is also available (hopefully up-to-date) in the README.
 
 == One Time Setup ==
 
+Omniplay should be installed on a fresh version of Ubuntu LTS 12.04.2 (32-bit).  Later releases, or 64-bit versions of Ubuntu are currently not supported.
+
 === Setup your OMNIPLAY_ENVIRONMENT ===
 Run the following code one time to setup your $OMNIPLAY_DIR environment
 
