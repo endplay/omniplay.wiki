@@ -220,7 +220,7 @@ print out error messages in any event.
 
 If you would like a simpler way to replay all groups from id <m> to <n>, try:
 
-    ./testall.py <m> <n>
+    ./testall.py {m} {n}
 
 NOTE/FIXME: This only works if your username is jflinn... I'll work on fixing it later...
 
